@@ -3,6 +3,8 @@ name: CVE Scanning with Trivy
 on:
   push:
     branches: [ '**' ]
+    paths-ignore:
+      - .github/CODEOWNERS
   pull_request:
     branches: [ '**' ]
 
